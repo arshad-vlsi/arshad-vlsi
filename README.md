@@ -75,7 +75,7 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [⚙️ Execution Unit RTL-to-GDSII](https://github.com/arshad-vlsi/Execution-Unit-RTL-to-GDSII) | 32-bit processor execution unit (decoder, 32×32 register file, 10-op ALU) — verified (10/10), synthesized (5,373 cells), and routed on 90nm at 100 MHz (+0.014 ns setup, +0.604 ns hold, 2.905 mW, zero violations) | Verilog · Xcelium · Genus · Innovus · 90nm |
+| [⚙️ Execution Unit RTL-to-GDSII](https://github.com/arshad-vlsi/Execution-Unit-RTL-to-GDSII) | 32-bit processor execution unit (decoder, 32×32 register file, 10-op ALU) — verified (10/10), synthesized (5,373 cells), and routed on 90nm at 100 MHz (+0.053 ns setup, +0.604 ns hold, 2.905 mW, zero violations) | Verilog · Xcelium · Genus · Innovus · 90nm |
 | [✖️ Booth's Multiplier](https://github.com/arshad-vlsi/booth-multiplier-synthesis) | Signed 4-bit Booth radix-2 multiplier — RTL to gate-level synthesis using Cadence Genus 21.14 on 90nm standard cell | Verilog · Cadence Genus · 90nm |
 | [🔄 Async FIFO](https://github.com/arshad-vlsi/async-fifo) | 6-module CDC design with Gray code pointer sync & 2-FF synchronizers | Verilog · Vivado |
 | [🔢 Up/Down Counter](https://github.com/arshad-vlsi/up-down-counter) | Dual counter verified via shared testbench & single waveform | Verilog · Vivado |
